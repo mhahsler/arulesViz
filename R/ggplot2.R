@@ -133,7 +133,7 @@ matrix_ggplot2 <- function(x,
   d$LHS <- as.integer(d$LHS)
   
   ggplot(d, aes(x = LHS, y = RHS, fill = .data[[measure]])) +
-    geom_raster() +
+    geom_tile() +
     scale_fill_gradient(low = colors[1],
                         high = colors[2],
                         na.value = "#FFFFFFFF") +
